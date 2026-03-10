@@ -1,0 +1,9 @@
+{
+"name": "tiktok-worker",
+"version": "1.0.0",
+"type": "module",
+"dependencies": {
+"playwright": "^1.40.0",
+"node-fetch": "^3.3.2"
+}
+}
